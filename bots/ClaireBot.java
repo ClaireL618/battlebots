@@ -60,28 +60,6 @@ Shooting:
     Shoot down - BattleBotArena.FIREDOWN 
     Shoot left - BattleBotArena.FIRELEFT 
     Shoot right - BattleBotArena.FIRERIGHT 
-
-SELF-ASSESSMENT
-I believe this program deserves a Level 4+ because it demonstrates advanced problem-solving, clear organization, and effective use of object-oriented programming learned in class. 
-Not only did I exceed the expectations from level 3, but I created a bot that performs above and beyond, implementing many features and coding strategies. 
-
-Logical and organized structure: 
-    The bot’s behavior is divided into clear sections (bullet dodging, attacking, targeting, bot dodging, tombstone dodging, and messaging) 
-    with thoroughly commented and indented code and effective naming conventions.
-
-Advanced coding concepts: 
-    I used what I learned in class to create my own insertion sort to rank bots by distance. 
-    I also used advanced control flow in my bot, combining nested if/else/else if statements, switch cases, arrays, array lists, and different loops (for, while) to handle movement, dodging, 
-    and targeting decisions
-
-Strategic actions: 
-    The bot continuously analyzes its surroundings, dodging bullets based on projectile direction, aligning for optimal attack shots, and detecting obstacles 
-    (dead bots) to avoid collisions. Code considers different situations the bot might encounter, while limiting CPU usage. 
- 
-Code organization: 
-    Includes complete headers, clear indentation, and meaningful variable names. Each method carries out a purposeful task, is easy to follow, 
-    and thoroughly commented.
-
 */
 
 package bots;

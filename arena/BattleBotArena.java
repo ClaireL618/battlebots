@@ -238,7 +238,7 @@ public class BattleBotArena extends JPanel implements MouseListener, MouseWheelL
 	/**
 	 * Bottom edge of the screen
 	 */
-	public static final int BOTTOM_EDGE = 700; //ROWBOTTOM - changed from 500// arena panel height is this constant + TEXT_BUFFER
+	public static final int BOTTOM_EDGE = 500; //ROWBOTTOM - changed from 500// arena panel height is this constant + TEXT_BUFFER
 	/**
 	 * Left edge of the screen
 	 */
@@ -620,11 +620,7 @@ public class BattleBotArena extends JPanel implements MouseListener, MouseWheelL
 		// ******************************
 		bots[1] = new ClaireBot();
 		bots[2] = new ChallengeBot();
-		bots[3] = new TestBot1();
-		bots[4] = new MessagesTest();
-		bots[5] = new LB(); 
-		bots[6] = new DS(); 
-		// bots[2] = new DodgeyBot();
+		bots[2] = new DodgeyBot();
 		// bots[3] = new xxxBot();
 		// bots[4] = new xxxBot();
 		// bots[5] = new xxxBot();
